@@ -36,3 +36,7 @@ sudo airmon-ng start wlan0
 #### Poznámky
 
 Při prvních třech pokusech nebylo heslo nalezeno z důvodu nesprávně sestaveného wordlistu (chybějící leetspeak variace). Po úpravě slovníku byl útok úspěšný.
+
+---
+**Předmět:** [[KBB]]
+**Související:** [[Commands]], [[Penetrator - Oliver]]

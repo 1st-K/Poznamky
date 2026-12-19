@@ -60,3 +60,7 @@ $$
 1,602 ~·~10 ~=~ 16,02~C
 $$
 ---
+
+---
+**Předmět:** [[Elektrotechnika]]
+**Související:** [[2. hodina]], [[3. hodina]], [[9. hodina - 31. 3. 2026]], [[17. 3. 2026|Fyzika – Práce a energie]]

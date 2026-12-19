@@ -33,3 +33,7 @@ Svatá Kateřina:
 * Bylo sesláno spousty filozofů aby se konvertovala ale ona je pře-argumentovala a konvertovala je na křesťanství
 * Byl jí nabídnut sňatek s jeho synem za její život který ona odmítla
 * Následně byla dána na kolo s ostny na kterém zemřela.
+
+---
+**Předmět:** [[Čeština]]
+**Související:** [[Čeština - 16. 4. 2026]]

@@ -75,4 +75,8 @@ Seš mrtvej muž, Franku.
 **Konec (Historická fakta):** * **Frank Cullotta:** Stal se korunním svědkem FBI (Operation Pendorf). Syndikát padl.
 * **Geraldine McGee:** O měsíc později nalezena mrtvá (předávkování).
 * **Anthony Spilotro:** Ubit k smrti vlastními lidmi v kukuřičném poli v Indianě za zničení byznysu v Las Vegas.
-* **Frank Rosenthal:** Přežil bombu v autě. Vyhoštěn z Las Vegas. Zemřel osamocen na Floridě v roce 2008. 
+* **Frank Rosenthal:** Přežil bombu v autě. Vyhoštěn z Las Vegas. Zemřel osamocen na Floridě v roce 2008.
+
+---
+**Předmět:** [[Čeština]]
+**Související:** [[Bloková výuka]], [[4. hodina asi - 29. 9. 2025]]

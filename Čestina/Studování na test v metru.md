@@ -17,3 +17,7 @@ metafora je přirovnání na základě podobnosti (zuby pily se blýskali jako z
 personifikace je dávání živých vlastností neživým objektům
 
 metonymie je když nazveš dílo jménem autora (takže poslouchám Mozarta myšleno jeho hudbu ne doslova toho autora)
+
+---
+**Předmět:** [[Čeština]]
+**Související:** [[4. hodina asi - 29. 9. 2025]], [[5. hodina - 6. 10. 2025]]

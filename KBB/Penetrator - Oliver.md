@@ -98,3 +98,7 @@ kde po prozkoumání packetů jsem našel vlajku:
 Penetrační test úspěšně prokázal kritickou zranitelnost nechráněné L2 vrstvy. Spoléhat na pouhou rychlost odpovědi legitimního DHCP serveru je architektonická naivita. Podvržením konfigurace přes vlastní rogue DHCP byl bez odporu ustaven Man-in-the-Middle útok, což vedlo k plné kompromitaci zachyceného TCP provozu a úspěšné exfiltraci vlajky.
 
 Síť bez aktivního nasazení DHCP Snoopingu nebo 802.1X je z podstaty nedůvěryhodná. Zavedení navržených mitigací je naprosté minimum pro přesun sítě z kategorie „hračka“ do kategorie „produkční prostředí“.
+
+---
+**Předmět:** [[KBB]]
+**Související:** [[Commands]], [[Report]], [[Sítě]], [[9. 11. 2026|Sítě – DHCP konfigurace]]

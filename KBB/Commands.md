@@ -15,3 +15,7 @@ Rbash escape - zakazuje absolutní cesty jako /bin/bash tak místo toho použije
 ```
 ssh <IP-ADRESS> -p 22 bash
 ```
+
+---
+**Předmět:** [[KBB]]
+**Související:** [[Report]], [[Penetrator - Oliver]], [[Penetrator - Váňa]]

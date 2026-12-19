@@ -21,3 +21,7 @@ The data had been being collected by researcher for months.
 The results will be announced by the committee next week.
 New equipment will be being installed by the technicians tomorrow morning.
 The stadium will be completed by the end of the year by the builders.
+
+---
+**Předmět:** [[Angličtina]]
+**Související:** [[Future Perfect<slash>Continous|Future Perfect / Continuous & Passives]]

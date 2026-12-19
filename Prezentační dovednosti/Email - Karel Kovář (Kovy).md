@@ -15,3 +15,7 @@ Kdybyste si na nás někdy udělal čas - ideálně do konce května, tak bychom
 
 S pozdravem,
 Oliver Sobčák a Adam Škrna
+
+---
+**Předmět:** [[Prezentační dovednosti]]
+**Související:** [[Zadání]]

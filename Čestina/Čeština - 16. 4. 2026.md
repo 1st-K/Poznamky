@@ -7,3 +7,7 @@ Budyšínský rukopis - Sborník veršovaných i prozaických (polemických) skl
 Pokud je to argumentování dvou názorů tak to je polemika
 
 Alegorická skladba má skrytý význam
+
+---
+**Předmět:** [[Čeština]]
+**Související:** [[Čeština - 12. 3. 2026]]

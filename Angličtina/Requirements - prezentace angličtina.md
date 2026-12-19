@@ -14,3 +14,7 @@ USA/UK
 Prague
 Management
 Labour market
+
+---
+**Předmět:** [[Angličtina]]
+**Související:** [[USA vs Greenland]], [[Prezentační dovednosti]]

@@ -24,3 +24,7 @@ cat flag
 	cd .ssh
 	'echo "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJLi8KPVt8cscjSA5K5BOIfc22LswB6yi2tV+AIAjCYd setup-key" > authorized_keys'
 	chmod 700 ~/.ssh
+
+---
+**Předmět:** [[KBB]]
+**Související:** [[Commands]], [[Penetrator - Oliver]]

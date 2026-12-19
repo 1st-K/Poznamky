@@ -32,3 +32,7 @@ When we arrived at the venue, we realised the catering arrangements have not bee
 Three people are reported to have been injured in the pile-up on the motorway earlier this afternoon.
 
 To avoid being caught in the rush-our traffic, we decided to set off
+
+---
+**Předmět:** [[Angličtina]]
+**Související:** [[Active => Passive - 07.12.2026]], [[Modal verbs]]
